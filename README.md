@@ -4,9 +4,6 @@ A desktop enclosure for an ATX power supply and an XY-SK60 adjustable DC convert
 
 [Print files](#print-files) · [Blank faceplate](#blank-faceplate) · [Parts list](#parts-list) · [Wiring](#wiring) · [Assembly](#assembly) · [Checks](#checks)
 
-> [!WARNING]
-> Work only on the low-voltage harness of a closed, undamaged ATX supply. Unplug the mains lead before assembly or wiring. The front switch leaves standby power active. Never open the PSU or modify its mains wiring. Keep its inlet, fan and exhaust clear. Read [Protection and limits](#protection-and-limits) before connecting a load.
-
 ## Print files
 
 Print **11 pieces**. Choose one back and one faceplate, then print the other six designs below. The foot is the only repeated part. Dimensions are in millimetres. Open a file and use GitHub’s **Download raw file** button to save it.
@@ -113,6 +110,7 @@ The [standby rail](https://www.intel.com/content/dam/www/public/us/en/documents/
 
 ### Protection and limits
 
+- Unplug the mains lead before wiring. The front switch leaves standby power active. Work only on the external low-voltage harness. Keep the PSU closed and leave its mains wiring untouched.
 - The diagram records the original direct connections. The fixed rails bypass the XY-SK60 current limit. **Before use, protect each outgoing positive branch**, including the converter feed, near the source with a suitable DC fuse. Choose the rating for the weakest wire, connection and device in that path and the available fault current. See [circuit protection principles](https://www.bluesea.com/support/articles/95/Choosing_Circuit_Protection).
 - Size shared returns for the total simultaneous current. Keep the unit unplugged if the conductor, connector, protection or cooling limits are unknown. Insulate unused leads individually and keep wires clear of the fan, rods and sharp edges.
 - The supplied listing advertises 6–36 V input and 0.5–36 V adjustable output. This build uses the 12 V rail. The [SK60 module guide](https://telemetry2u.com/downloads/SK60_SK120_Power_Supply_User_Guide.pdf) covers several variants. Check your exact version. The finished unit has no verified continuous output rating.
