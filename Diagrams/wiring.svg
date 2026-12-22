@@ -1,129 +1,103 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1090" viewBox="0 0 1440 1090" role="img" aria-labelledby="title desc">
-<title id="title">ATX bench supply wiring</title>
-<desc id="desc">External DC harness of a closed ATX supply. Three fixed rails share a common terminal. The 12 volt rail feeds the XY-SK60. Its output supplies the XT60 and two binding posts in parallel. A rocker switches PS_ON to COM and standby power feeds a resistor and LED.</desc>
-<style>text{font-family:DejaVu Sans,sans-serif;fill:#142b39;font-size:22px}.h{font-weight:bold;font-size:26px}.k{font-size:18px;letter-spacing:1.6px;font-weight:bold}.n{font-size:19px;fill:#465d6b}.w{fill:#fff}.b{font-weight:bold}.t{font-size:38px;font-weight:bold}</style>
-<rect width="1440" height="1090" fill="#f4f7f9"/>
-<rect width="1440" height="112" fill="#142b39"/>
-<path d="M0 0H14V112H0" fill="#ffb312"/>
-<text x="48" y="53" class="t w" text-anchor="start">ATX bench power supply</text>
-<text x="50" y="87" class="w" text-anchor="start">External DC wiring   /   Original build   /   See README before connecting loads</text>
-<text x="1384" y="64" class="k w" text-anchor="end">XY-SK60    +    ATX</text>
-<rect x="36" y="142" width="282" height="894" rx="14" fill="#e3ebef" stroke="#ccd7dd" stroke-width="2"/>
-<text x="60" y="187" class="h" text-anchor="start">ATX harness</text>
-<text x="60" y="218" class="n" text-anchor="start">Signal names</text>
-<rect x="1008" y="142" width="394" height="271" rx="14" fill="#fff" stroke="#ccd7dd" stroke-width="2"/>
-<rect x="447" y="467" width="371" height="165" rx="14" fill="#fff" stroke="#ccd7dd" stroke-width="2"/>
-<rect x="1008" y="440" width="394" height="228" rx="14" fill="#fff" stroke="#ccd7dd" stroke-width="2"/>
-<rect x="440" y="706" width="456" height="248" rx="14" fill="#fff" stroke="#ccd7dd" stroke-width="2"/>
-<rect x="932" y="706" width="470" height="248" rx="14" fill="#fff" stroke="#ccd7dd" stroke-width="2"/>
-<text x="1038" y="186" class="h" text-anchor="start">Fixed terminals</text>
-<path d="M318 238H1008" fill="none" stroke="#b88000" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="286" y="246" class="b" text-anchor="end">+12 V</text>
-<circle cx="318" cy="238" r="11" fill="#b88000"/>
-<circle cx="318" cy="238" r="5" fill="white"/>
-<circle cx="1008" cy="238" r="11" fill="#b88000"/>
-<circle cx="1008" cy="238" r="5" fill="white"/>
-<text x="1038" y="246" class="" text-anchor="start">12 V  /  top orange</text>
-<path d="M318 284H1008" fill="none" stroke="#ca3148" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="286" y="292" class="b" text-anchor="end">+5 V</text>
-<circle cx="318" cy="284" r="11" fill="#ca3148"/>
-<circle cx="318" cy="284" r="5" fill="white"/>
-<circle cx="1008" cy="284" r="11" fill="#ca3148"/>
-<circle cx="1008" cy="284" r="5" fill="white"/>
-<text x="1038" y="292" class="" text-anchor="start">5 V  /  middle orange</text>
-<path d="M318 330H1008" fill="none" stroke="#d86513" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="286" y="338" class="b" text-anchor="end">+3.3 V</text>
-<circle cx="318" cy="330" r="11" fill="#d86513"/>
-<circle cx="318" cy="330" r="5" fill="white"/>
-<circle cx="1008" cy="330" r="11" fill="#d86513"/>
-<circle cx="1008" cy="330" r="5" fill="white"/>
-<text x="1038" y="338" class="" text-anchor="start">3.3 V  /  bottom orange</text>
-<path d="M318 376H1008" fill="none" stroke="#273845" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="286" y="384" class="b" text-anchor="end">COM</text>
-<circle cx="318" cy="376" r="11" fill="#273845"/>
-<circle cx="318" cy="376" r="5" fill="white"/>
-<circle cx="1008" cy="376" r="11" fill="#273845"/>
-<circle cx="1008" cy="376" r="5" fill="white"/>
-<text x="1038" y="384" class="" text-anchor="start">GND  /  single black</text>
-<text x="455" y="192" class="k" text-anchor="start">FIXED OUTPUTS</text>
-<text x="455" y="218" class="n" text-anchor="start">No branch fuses shown • See protection notes</text>
-<text x="633" y="506" class="h" text-anchor="middle">XY-SK60</text>
-<text x="633" y="536" class="n" text-anchor="middle">Adjustable converter</text>
-<path d="M318 566H447" fill="none" stroke="#b88000" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="286" y="574" class="b" text-anchor="end">+12 V</text>
-<circle cx="318" cy="566" r="11" fill="#b88000"/>
-<circle cx="318" cy="566" r="5" fill="white"/>
-<circle cx="447" cy="566" r="11" fill="#b88000"/>
-<circle cx="447" cy="566" r="5" fill="white"/>
-<text x="473" y="573" class="b" text-anchor="start">IN+</text>
-<text x="792" y="573" class="b" text-anchor="end">OUT+</text>
-<path d="M318 608H447" fill="none" stroke="#273845" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="286" y="616" class="b" text-anchor="end">COM</text>
-<circle cx="318" cy="608" r="11" fill="#273845"/>
-<circle cx="318" cy="608" r="5" fill="white"/>
-<circle cx="447" cy="608" r="11" fill="#273845"/>
-<circle cx="447" cy="608" r="5" fill="white"/>
-<text x="473" y="615" class="b" text-anchor="start">IN−</text>
-<text x="792" y="615" class="b" text-anchor="end">OUT−</text>
-<text x="1038" y="480" class="b" text-anchor="start">Shared adjustable output</text>
-<path d="M818 566H908V515H1008" fill="none" stroke="#ca3148" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M908 566V591H1008" fill="none" stroke="#ca3148" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M818 608H880V622H954V642H1008" fill="none" stroke="#273845" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M954 579V548H1008" fill="none" stroke="#273845" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M954 579V581C970 581 970 601 954 601V622" fill="none" stroke="#273845" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
-<circle cx="818" cy="566" r="11" fill="#ca3148"/>
-<circle cx="818" cy="566" r="5" fill="white"/>
-<circle cx="818" cy="608" r="11" fill="#273845"/>
-<circle cx="818" cy="608" r="5" fill="white"/>
-<circle cx="908" cy="566" r="7" fill="#ca3148"/>
-<circle cx="954" cy="622" r="6" fill="#273845"/>
-<circle cx="1008" cy="515" r="11" fill="#ca3148"/>
-<circle cx="1008" cy="515" r="5" fill="white"/>
-<text x="1038" y="522" class="" text-anchor="start">XT60  +</text>
-<circle cx="1008" cy="548" r="11" fill="#273845"/>
-<circle cx="1008" cy="548" r="5" fill="white"/>
-<text x="1038" y="555" class="" text-anchor="start">XT60  −</text>
-<circle cx="1008" cy="591" r="11" fill="#ca3148"/>
-<circle cx="1008" cy="591" r="5" fill="white"/>
-<text x="1038" y="598" class="" text-anchor="start">Red binding post  +</text>
-<circle cx="1008" cy="642" r="11" fill="#273845"/>
-<circle cx="1008" cy="642" r="5" fill="white"/>
-<text x="1038" y="649" class="" text-anchor="start">Black binding post  −</text>
-<text x="465" y="750" class="h" text-anchor="start">Front rocker</text>
-<text x="286" y="812" class="b" text-anchor="end">PS_ON#</text>
-<circle cx="318" cy="804" r="11" fill="#017653"/>
-<circle cx="318" cy="804" r="5" fill="white"/>
-<path d="M329 804H595" fill="none" stroke="#017653" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="286" y="918" class="b" text-anchor="end">COM</text>
-<circle cx="318" cy="910" r="11" fill="#273845"/>
-<circle cx="318" cy="910" r="5" fill="white"/>
-<path d="M329 910H595" fill="none" stroke="#273845" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M595 804H660" fill="none" stroke="#017653" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M660 910H595" fill="none" stroke="#273845" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M660 910L610 833" fill="none" stroke="#273845" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
-<circle cx="660" cy="804" r="11" fill="#017653"/>
-<circle cx="660" cy="804" r="5" fill="white"/>
-<circle cx="660" cy="910" r="11" fill="#273845"/>
-<circle cx="660" cy="910" r="5" fill="white"/>
-<text x="697" y="834" class="n" text-anchor="start">Close to</text>
-<text x="697" y="863" class="n" text-anchor="start">enable rails</text>
-<text x="956" y="750" class="h" text-anchor="start">Standby indicator</text>
-<text x="286" y="986" class="b" text-anchor="end">+5VSB</text>
-<circle cx="318" cy="978" r="11" fill="#833ba6"/>
-<circle cx="318" cy="978" r="5" fill="white"/>
-<path d="M329 978H914V803H997" fill="none" stroke="#833ba6" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
-<rect x="997" y="788" width="110" height="30" fill="white" stroke="#273845" stroke-width="4"/>
-<text x="1052" y="854" class="b" text-anchor="middle">470 Ω</text>
-<path d="M1107 803H1170" fill="none" stroke="#833ba6" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M1170 781V825L1210 803Z" fill="#273845"/>
-<path d="M1210 781V825 M1210 803H1346V910H922V1016H329" fill="none" stroke="#273845" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M1182 778l17 -17m-10 0h10v10" fill="none" stroke="#833ba6" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M1204 778l17 -17m-10 0h10v10" fill="none" stroke="#833ba6" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="1191" y="854" class="b" text-anchor="middle">LED</text>
-<text x="1151" y="886" class="n" text-anchor="middle">Anode +</text>
-<text x="1280" y="886" class="n" text-anchor="middle">Cathode −</text>
-<text x="286" y="1024" class="b" text-anchor="end">COM</text>
-<circle cx="318" cy="1016" r="11" fill="#273845"/>
-<circle cx="318" cy="1016" r="5" fill="white"/>
-<text x="49" y="1067" class="n" text-anchor="start">Repeated ATX labels share a rail. Dots mark joins. The curved crossover is unconnected. Keep OUT− separate from COM.</text>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1120" height="624" viewBox="0 0 1120 624" role="img" aria-labelledby="title desc">
+  <title id="title">ATX bench supply wiring</title>
+  <desc id="desc">The 12 V rail feeds the fixed socket and the XY-SK60. Its adjustable output feeds the centre posts and XT60 in parallel. ATX COM returns the fixed outputs, converter input, switch and standby LED. The LED has a 470 ohm series resistor. Dots mark connections, and wire bridges cross without connecting.</desc>
+  <defs>
+    <style>
+      text { font-family: "Liberation Sans", Arial, sans-serif; font-size: 21px; fill: #111 }
+      .wire { stroke: #080808; stroke-width: 4; fill: none }
+      .contact { stroke: #142228; stroke-width: 2.5 }
+      .polarity { font-size: 26px; font-weight: bold }
+      .note { font-size: 18px }
+    </style>
+    <circle id="pin" r="17" class="contact"/>
+    <circle id="dot" r="6.5" fill="#080808"/>
+    <g id="socket" class="contact">
+      <circle r="18"/>
+      <circle r="8" fill="#fff"/>
+    </g>
+  </defs>
+  <rect width="1120" height="624" fill="#fff"/>
+
+  <!-- Fixed rails and the single common return. -->
+  <g class="wire">
+    <path d="M145 246H938 M145 308H938 M145 370H938 M145 432H938"/>
+    <path d="M230 246V85H360"/>
+    <path d="M300 432V380 Q280 370 300 360V318 Q280 308 300 298V256 Q280 246 300 236V151H360" style="stroke:white;stroke-width:12"/>
+    <path d="M300 432V380 Q280 370 300 360V318 Q280 308 300 298V256 Q280 246 300 236V151H360"/>
+    <path d="M596 85H938 M596 151H938"/>
+    <path d="M145 494H445 M542 494H795 M145 556H594 M625 556H795V432"/>
+  </g>
+  <use xlink:href="#dot" x="230" y="246"/>
+  <use xlink:href="#dot" x="300" y="432"/>
+  <use xlink:href="#dot" x="795" y="432"/>
+  <use xlink:href="#dot" x="795" y="494"/>
+
+  <!-- ATX cable colours -->
+  <text x="145" y="200" text-anchor="middle">ATX</text>
+  <g text-anchor="end">
+    <text x="109" y="253">+12 V</text>
+    <text x="109" y="315">+5 V</text>
+    <text x="109" y="377">+3.3 V</text>
+    <text x="109" y="439">COM</text>
+    <text x="109" y="501">PS_ON#</text>
+    <text x="109" y="563">+5VSB</text>
+  </g>
+  <use xlink:href="#pin" x="145" y="246" fill="#ffc400"/>
+  <use xlink:href="#pin" x="145" y="308" fill="#ed1515"/>
+  <use xlink:href="#pin" x="145" y="370" fill="#e97720"/>
+  <use xlink:href="#pin" x="145" y="432" fill="black"/>
+  <use xlink:href="#pin" x="145" y="494" fill="#40852f"/>
+  <use xlink:href="#pin" x="145" y="556" fill="#823aaa"/>
+
+  <!-- Adjustable output -->
+  <text x="478" y="36" text-anchor="middle">XY-SK60 buck-boost converter</text>
+  <rect x="360" y="54" width="236" height="128" fill="#dedede" class="contact"/>
+  <g text-anchor="middle">
+    <text x="387" y="125">IN</text>
+    <text x="558" y="125">OUT</text>
+    <text x="745" y="36">Binding posts</text>
+    <text x="938" y="36">XT60</text>
+  </g>
+  <g class="polarity" text-anchor="middle">
+    <text class="polarity" x="385" y="93">+</text>
+    <text class="polarity" x="385" y="159">−</text>
+    <text class="polarity" x="571" y="93">+</text>
+    <text class="polarity" x="571" y="159">−</text>
+  </g>
+  <use xlink:href="#socket" x="745" y="85" fill="#ed1515"/>
+  <use xlink:href="#socket" x="745" y="151" fill="#090909"/>
+  <path class="contact" fill="#ffca28" d="M908 56H955L968 69V167L955 180H908Z"/>
+  <circle cx="938" cy="85" r="11" fill="#fff" class="contact"/>
+  <circle cx="938" cy="151" r="11" fill="#fff" class="contact"/>
+  <text class="polarity" x="983" y="93">+</text>
+  <text class="polarity" x="983" y="159">−</text>
+
+  <!-- Fixed sockets -->
+  <text x="938" y="211" text-anchor="middle">Fixed outputs</text>
+  <g fill="#f57c19">
+    <use xlink:href="#socket" x="938" y="246"/>
+    <use xlink:href="#socket" x="938" y="308"/>
+    <use xlink:href="#socket" x="938" y="370"/>
+  </g>
+  <use xlink:href="#socket" x="938" y="432" fill="black"/>
+  <text x="978" y="253">12 V</text>
+  <text x="978" y="315">5 V</text>
+  <text x="978" y="377">3.3 V</text>
+  <text x="978" y="439">GND</text>
+
+  <!-- PS_ON and standby indicator -->
+  <path class="wire" d="M445 494L534 462"/>
+  <use xlink:href="#dot" x="445" y="494"/>
+  <use xlink:href="#dot" x="542" y="494"/>
+  <text x="494" y="524" text-anchor="middle">Power switch</text>
+  <rect x="247" y="539" width="106" height="34" fill="#15617b" class="contact"/>
+  <text x="300" y="563" text-anchor="middle" style="fill:white">470 Ω</text>
+  <path class="wire" d="M625 537V575"/>
+  <path d="M594 538L625 556L594 574Z" fill="#111"/>
+  <g fill="none" stroke="#111" stroke-width="2.5">
+    <path d="M604 534l17 -17m-9 0h9v9 M625 534l17 -17m-9 0h9v9"/>
+  </g>
+  <text x="610" y="603" text-anchor="middle">Standby LED</text>
+  <text x="575" y="546" class="note">+</text>
+  <text x="638" y="546" class="note">−</text>
 </svg>
