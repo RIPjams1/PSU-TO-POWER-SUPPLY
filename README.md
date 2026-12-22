@@ -4,10 +4,6 @@ A desktop enclosure for an ATX power supply and an XY-SK60 adjustable DC convert
 
 [Print files](#print-files) · [Blank faceplate](#blank-faceplate) · [Parts list](#parts-list) · [Wiring](#wiring) · [Assembly](#assembly) · [Checks](#checks)
 
-<img src="Images/bench-supply.jpg" width="390" alt="Original black and yellow bench supply with an XT60 at the top, digital controller, two adjustable posts and three orange fixed outputs">
-
-*Original build with heat-set inserts. The downloadable parts have revised PSU mounting holes and faceplate details.*
-
 > [!WARNING]
 > Work only on the low-voltage harness of a closed, undamaged ATX supply. Unplug the mains lead before assembly or wiring. The front switch leaves standby power active. Never open the PSU or modify its mains wiring. Keep its inlet, fan and exhaust clear. Read [Protection and limits](#protection-and-limits) before connecting a load.
 
@@ -33,8 +29,6 @@ Print **11 pieces**. Choose one back and one faceplate, then print the other six
 For a custom layout, start with the **94 × 160 × 4.9 mm** blank. Sketch your cutouts on the front face (Z = 0) and cut through to the back. The origin is at the centre. Keep the four corner notches for the M4 rods.
 
 The frame exposes **88 × 154 mm** with 2 mm corner radii. The spacer behind it clears a centred **87 × 151 mm** rectangle. Allow room for clips, nuts and wiring.
-
-<img src="Diagrams/blank-faceplate.svg" width="390" alt="Blank faceplate, 94 mm wide by 160 mm high, 4.9 mm thick with four R2.1 corner notches">
 
 ### Two-colour faceplate
 
@@ -68,7 +62,7 @@ The letters and lines fill 1 mm recesses and finish flush. The decimal point was
 | 1 | Indicator LED | Standby, 4.7 mm opening. Check bezel or lens fit |
 | 1 | 470 Ω series resistor | Standby LED, ¼ W is sufficient for this 5 V circuit |
 | As needed | Insulated wire, suitable terminals, heat shrink, strain relief and cable ties | Match conductor and termination ratings to the intended current |
-| As designed | DC branch fuses and holders | Recommended addition to the photographed build. See [protection](#protection-and-limits) |
+| As designed | DC branch fuses and holders | Recommended addition to the original build. See [protection](#protection-and-limits) |
 
 The 14 × 6 mm rectangular opening above the fixed ground terminal is retained from the final CAD. No additional electrical function was specified for it.
 
