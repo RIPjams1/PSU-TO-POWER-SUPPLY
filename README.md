@@ -2,7 +2,7 @@
 
 A desktop enclosure for an ATX power supply and an XY-SK60 adjustable DC converter. Three orange terminals provide **12 V, 5 V and 3.3 V**. The XT60 and centre binding posts share **one adjustable output**.
 
-[Print files](#print-files) · [Parts list](#parts-list) · [Wiring](#wiring) · [Assembly](#assembly) · [Checks](#checks)
+[Print files](#print-files) · [Blank faceplate](#blank-faceplate) · [Parts list](#parts-list) · [Wiring](#wiring) · [Assembly](#assembly) · [Checks](#checks)
 
 <img src="Images/bench-supply.jpg" width="390" alt="Original black and yellow bench supply with an XT60 at the top, digital controller, two adjustable posts and three orange fixed outputs">
 
@@ -25,6 +25,23 @@ Print **11 pieces**. Choose one back and one faceplate, then print the other six
 | Upper vent | 1 | [STL](STL/Common/vent-top.stl) | Stepped, 4.34 mm overall |
 | Lower vent | 1 | [STL](STL/Common/vent-bottom.stl) | Flat, 1.75 mm |
 | Feet | 4 | [STL](STL/Common/foot.stl) | Glue into the underside recesses |
+
+### Blank faceplate
+
+**[Download the blank STEP](CAD/blank-faceplate.step)** · [Open the dimensioned drawing](Diagrams/blank-faceplate.svg)
+
+Use this solid to design a custom panel. It has no component holes, lettering or mounting holes. Keep the four open corner reliefs for the M4 rods. Print your finished design in place of the standard faceplate.
+
+| Feature | Dimensions in mm |
+|---|---|
+| Overall width × height × thickness | 94 × 160 × 4.9 |
+| Visible opening inside the frame | 88 × 154, with R2 corners |
+| Centred rectangle clear of the rear spacer | 87 × 151 |
+| Corner reliefs | 4 × R2.1 |
+
+Sketch on the front face at Z = 0. The origin is at the centre, with X across the width and Y up the panel. Cut through towards Z = −4.9 mm. Check that bezels clear the front frame and that component bodies, retaining clips and wiring fit behind the plate.
+
+[![Front, edge and corner views with dimensions and clearance guides](Diagrams/blank-faceplate.svg)](Diagrams/blank-faceplate.svg)
 
 ### Two-colour faceplate
 
