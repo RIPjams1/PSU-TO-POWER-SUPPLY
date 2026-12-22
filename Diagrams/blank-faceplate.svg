@@ -1,74 +1,29 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 908" width="1240" height="908" role="img" aria-labelledby="title desc">
-  <title id="title">Blank ATX faceplate · dimensions in millimetres</title>
-  <desc id="desc">Front view of a 94 by 160 millimetre panel with 4.9 millimetre thickness. Four open corner reliefs clear the threaded rods. The frame exposes 88 by 154 millimetres. The rear spacer clears a central rectangle of 87 by 151 millimetres.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 780" width="700" height="780" role="img" aria-labelledby="title desc">
+  <title id="title">Blank faceplate dimensions in mm</title>
+  <desc id="desc">94 wide, 160 high and 4.9 thick, with four open R2.1 corner reliefs for the M4 rods.</desc>
   <defs>
-    <style>
-      text {font-family:DejaVu Sans,sans-serif;fill:#142b39;font-size:20px}
-      .title {font-size:33px;font-weight:bold;fill:white}
-      .tag {font-size:16px;letter-spacing:1.5px;font-weight:bold}
-      .value {font-size:27px;font-weight:bold}
-      .small {font-size:17px;fill:#405566}
-      .part {fill:#fff3ca;stroke:#142b39;stroke-width:2.4}
-      .ext {fill:none;stroke:#617484;stroke-width:1.3}
-      .dim {fill:none;stroke:#142b39;stroke-width:1.7;marker-start:url(#arrow);marker-end:url(#arrow)}
-      .axis {stroke:#647b89;stroke-width:1.1;stroke-dasharray:15 5 3 5}
-    </style>
-    <marker id="arrow" viewBox="0 0 10 8" refX="10" refY="4" markerWidth="9" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 4L0 8Z" fill="#142b39"/></marker>
+    <marker id="arrow" viewBox="0 0 12 6" refX="12" refY="3" markerWidth="12" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0 0L12 3L0 6Z"/>
+    </marker>
   </defs>
-  <rect width="1240" height="908" fill="#fff"/>
-  <rect width="1240" height="86" fill="#142b39"/><rect width="12" height="86" fill="#ffb312"/>
-  <text x="40" y="55" class="title">Blank faceplate</text>
-  <text x="1195" y="52" text-anchor="end" class="tag" style="fill:white">ATX BENCH SUPPLY   /   MILLIMETRES</text>
-  <!-- Front profile at 4 SVG units per mm. Corner arcs are concave rod reliefs. -->
-  <g transform="translate(150 170)">
-    <path class="part" d="M7.875 0H368.125A8.4 8.4 0 0 0 376 13.988V626.012A8.4 8.4 0 0 0 368.125 640H7.875A8.4 8.4 0 0 0 0 626.012V13.988A8.4 8.4 0 0 0 7.875 0Z"/>
-    <rect x="12" y="12" width="352" height="616" rx="8" stroke="#007c83" stroke-dasharray="10 5" fill="#e2f4f2" stroke-width="2"/>
-    <rect x="14" y="18" width="348" height="604" stroke="#655296" stroke-dasharray="3 5" stroke-width="1.8" fill="#fff"/>
-    <path class="axis" d="M188 -14V224M188 298V654M-14 320H390"/>
-    <circle cx="188" cy="320" r="4" fill="#142b39"/>
-    <text x="203" y="350" class="small">0, 0</text>
-    <text x="188" y="250" text-anchor="middle" class="tag">FRONT FACE</text>
-    <text x="188" y="280" text-anchor="middle">Z = 0</text>
-    <path class="ext" d="M0 4V-48M376 4V-48M0 0H-71M0 640H-71"/>
-    <path class="dim" d="M0 -35H376M-56 0V640"/>
-    <text x="188" y="-47" text-anchor="middle" class="value">94</text>
-    <text class="value" transform="translate(-71 320) rotate(-90)" text-anchor="middle">160</text>
-  </g>
-  <rect class="part" x="652" y="170" width="19.6" height="640"/>
-  <path class="ext" d="M652 162V122M671.6 162V122"/>
-  <path d="M601 135H652M722 135H671.6" stroke="#142b39" stroke-width="1.7" fill="none" marker-end="url(#arrow)"/>
-  <text x="662" y="115" class="value" text-anchor="middle">4.9</text>
-  <text x="338" y="856" text-anchor="middle" class="tag">FRONT</text>
-  <text x="662" y="856" text-anchor="middle" class="tag">EDGE</text>
-  <path d="M758 124V863" stroke="#ccdae0" stroke-width="2"/>
-  <g transform="translate(802 0)">
-    <text y="156" class="tag">LAYOUT GUIDE</text>
-    <path d="M0 207H46" stroke="#007c83" stroke-width="3" stroke-dasharray="10 5"/>
-    <text x="62" y="215" class="value">88 × 154</text>
-    <text y="252">Visible frame opening</text>
-    <text y="282" class="small">3 mm inset per side, R2 corners</text>
-    <path d="M0 335H46" stroke="#655296" stroke-width="3" stroke-dasharray="3 5"/>
-    <text x="62" y="343" class="value">87 × 151</text>
-    <text y="380">Clear rectangle at the spacer</text>
-    <text y="410" class="small">Check part depth and wiring separately.</text>
-    <path d="M0 445H392" stroke="#ccdae0" stroke-width="2"/>
-    <text y="493" class="tag">CORNER DETAIL   /   4 PLACES</text>
-    <g transform="translate(22 535)">
-      <path d="M0 150V83.927A50.4 50.4 0 0 0 47.251 0H151V150Z" fill="#fff3ca"/>
-      <path d="M0 150V83.927A50.4 50.4 0 0 0 47.251 0H151" stroke="#142b39" stroke-width="2.4" fill="none"/>
-      <path d="M-20 34.67H86M10.67 -13V110" class="axis"/>
-      <circle cx="10.67" cy="34.67" r="3" fill="#142b39"/>
-      <path d="M10.67 34.67L46.31 70.31" stroke="#142b39" stroke-width="1.7" marker-end="url(#arrow)"/>
-      <text x="55" y="99" class="value">R2.1</text>
+  <rect width="700" height="780" fill="white"/>
+  <!-- 4 drawing units per mm -->
+  <g transform="translate(104 82)" fill="none" stroke="#111" stroke-width="2">
+    <path d="M7.875 0H368.125A8.4 8.4 0 0 0 376 13.988V626.012A8.4 8.4 0 0 0 368.125 640H7.875A8.4 8.4 0 0 0 0 626.012V13.988A8.4 8.4 0 0 0 7.875 0Z"/>
+    <rect x="467" y="0" width="19.6" height="640"/>
+    <g stroke-width="1.1">
+      <path d="M0 6V-45M376 6V-45M0 0H-60M0 640H-60M467 -8V-45M486.6 -8V-45"/>
+      <path d="M0 -35H376M-50 0V640" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+      <path d="M425 -35H467M528 -35H486.6" marker-end="url(#arrow)"/>
+      <path d="M213 85H292L367.5 10.8" marker-end="url(#arrow)"/>
     </g>
-    <text x="195" y="563">Open relief</text>
-    <text x="195" y="592">for M4 rod</text>
-    <text x="195" y="643" class="small">Centres from origin</text>
-    <text x="195" y="670" class="small">X ±46.555</text>
-    <text x="195" y="697" class="small">Y ±78.555</text>
-    <rect x="-5" y="744" width="404" height="112" rx="8" fill="#edf3f6"/>
-    <text x="12" y="779" class="small">Dashed lines are clearance guides.</text>
-    <text x="12" y="807" class="small">Keep the outer profile intact.</text>
-    <text x="12" y="835" class="small">Use the STEP file for exact geometry.</text>
+  </g>
+  <g fill="#111" font-family="Arial, Helvetica, sans-serif" font-size="23" text-anchor="middle">
+    <text x="292" y="37">94</text>
+    <text transform="translate(44 402) rotate(-90)">160</text>
+    <text x="581" y="37">4.9</text>
+    <text x="354" y="157" font-size="19">4 × R2.1</text>
+    <text x="104" y="759" font-size="18" text-anchor="start">Blank faceplate</text>
+    <text x="591" y="759" font-size="18" text-anchor="end">All dimensions in mm</text>
   </g>
 </svg>

@@ -28,20 +28,13 @@ Print **11 pieces**. Choose one back and one faceplate, then print the other six
 
 ### Blank faceplate
 
-**[Download the blank STEP](CAD/blank-faceplate.step)** · [Open the dimensioned drawing](Diagrams/blank-faceplate.svg)
+[Blank STEP file](CAD/blank-faceplate.step) · [Dimensioned drawing](Diagrams/blank-faceplate.svg)
 
-Use this solid to design a custom panel. It has no component holes, lettering or mounting holes. Keep the four open corner reliefs for the M4 rods. Print your finished design in place of the standard faceplate.
+For a custom layout, start with the **94 × 160 × 4.9 mm** blank. Sketch your cutouts on the front face (Z = 0) and cut through to the back. The origin is at the centre. Keep the four corner notches for the M4 rods.
 
-| Feature | Dimensions in mm |
-|---|---|
-| Overall width × height × thickness | 94 × 160 × 4.9 |
-| Visible opening inside the frame | 88 × 154, with R2 corners |
-| Centred rectangle clear of the rear spacer | 87 × 151 |
-| Corner reliefs | 4 × R2.1 |
+The frame exposes **88 × 154 mm** with 2 mm corner radii. The spacer behind it clears a centred **87 × 151 mm** rectangle. Allow room for clips, nuts and wiring.
 
-Sketch on the front face at Z = 0. The origin is at the centre, with X across the width and Y up the panel. Cut through towards Z = −4.9 mm. Check that bezels clear the front frame and that component bodies, retaining clips and wiring fit behind the plate.
-
-[![Front, edge and corner views with dimensions and clearance guides](Diagrams/blank-faceplate.svg)](Diagrams/blank-faceplate.svg)
+<img src="Diagrams/blank-faceplate.svg" width="390" alt="Blank faceplate, 94 mm wide by 160 mm high, 4.9 mm thick with four R2.1 corner notches">
 
 ### Two-colour faceplate
 
