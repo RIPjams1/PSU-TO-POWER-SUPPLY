@@ -59,7 +59,7 @@ The letters and lines fill 1 mm recesses and finish flush. The decimal point was
 | 1 | Indicator LED | Standby, 4.7 mm opening. Check bezel or lens fit |
 | 1 | 470 Ω series resistor | Standby LED, ¼ W is sufficient for this 5 V circuit |
 | As needed | Insulated wire, suitable terminals, heat shrink, strain relief and cable ties | Match conductor and termination ratings to the intended current |
-| As designed | DC branch fuses and holders | Recommended addition to the original build. See [protection](#protection-and-limits) |
+| As designed | DC branch fuses and holders | Recommended addition to the original build. See [protection](ASSEMBLY.md#protection-and-limits) |
 
 The 14 × 6 mm rectangular opening above the fixed ground terminal is retained from the final CAD. No additional electrical function was specified for it.
 
@@ -108,11 +108,4 @@ Use the terminal markings on your module. Keep the adjustable return on OUT−. 
 
 The [standby rail](https://www.intel.com/content/dam/www/public/us/en/documents/design-guides/resellers-power-supply-design-guide-changes.pdf#page=24) is active whenever the PSU receives AC. The reported LED wiring indicates standby power. If it only lights under load, recheck the actual circuit with power disconnected. An unlit LED does not prove that power is absent.
 
-### Protection and limits
-
-- Unplug the mains lead before wiring. The front switch leaves standby power active. Work only on the external low-voltage harness. Keep the PSU closed and leave its mains wiring untouched.
-- The diagram records the original direct connections. The fixed rails bypass the XY-SK60 current limit. **Before use, protect each outgoing positive branch**, including the converter feed, near the source with a suitable DC fuse. Choose the rating for the weakest wire, connection and device in that path and the available fault current. See [circuit protection principles](https://www.bluesea.com/support/articles/95/Choosing_Circuit_Protection).
-- Size shared returns for the total simultaneous current. Keep the unit unplugged if the conductor, connector, protection or cooling limits are unknown. Insulate unused leads individually and keep wires clear of the fan, rods and sharp edges.
-- The supplied listing advertises 6–36 V input and 0.5–36 V adjustable output. This build uses the 12 V rail. The [SK60 module guide](https://telemetry2u.com/downloads/SK60_SK120_Power_Supply_User_Guide.pdf) covers several variants. Check your exact version. The finished unit has no verified continuous output rating.
-
-[View assembly instructions and checks →](ASSEMBLY.md)
+[Protection and limits](ASSEMBLY.md#protection-and-limits) · [Assembly instructions and checks](ASSEMBLY.md#assembly)
